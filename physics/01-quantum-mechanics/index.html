@@ -1142,5 +1142,6 @@ function entReset(){entCount=0;entCorr=0;entResults=[];entParticles=[];document.
 new IntersectionObserver(([e])=>{if(e.isIntersecting&&!entAnimId)entDraw();else if(!e.isIntersecting&&entAnimId){cancelAnimationFrame(entAnimId);entAnimId=null}},{threshold:.1}).observe(entCv);
 </script>
 <script src="/read-status.js"></script>
+<script src="/now-reading.js"></script>
 </body>
 </html>
